@@ -66,3 +66,4 @@ Yes. Set the LFO rate control to Sync mode and Dent 2 follows your host project 
 Unfiltered Audio and Dent 2 are trademarks of Unfiltered Audio. Windows is a trademark of Microsoft Corporation. All other product names are acknowledged as property of their respective owners.
 
 <!-- m:37a90fdb46 -->
+
